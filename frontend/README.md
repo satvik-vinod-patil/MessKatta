@@ -108,7 +108,7 @@ npm start
 ## 📱 Contact  
 For any queries or collaboration, feel free to reach out! 📩  
 
-💻 **Developed by:** Pranav Sutar 🚀  
+💻 **Developed by:** Satvik Patil 🚀  
 
 ---
 
